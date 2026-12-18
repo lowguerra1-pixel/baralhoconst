@@ -158,6 +158,54 @@ h2 .dest{color:var(--vinho)}
 .faq details[open] summary:after{content:"–"}
 .faq details p{padding:0 18px 16px;color:var(--sub);font-size:16px}
 
+/* ---------- especialista ---------- */
+.esp{display:grid;gap:22px;align-items:center;max-width:680px;margin:0 auto}
+.esp .foto{position:relative;width:min(260px,72vw);margin:0 auto}
+.esp .foto img{border-radius:50%;border:5px solid #fff;box-shadow:0 0 0 3px var(--ouro),0 16px 36px rgba(34,25,52,.22);aspect-ratio:1/1;object-fit:cover}
+.esp .foto .selo-esp{position:absolute;right:-4px;bottom:10px;background:var(--vinho);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;padding:6px 10px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+.esp .kicker{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--vinho);text-transform:uppercase;text-align:center}
+.esp h2{margin:4px 0 4px}
+.esp .cargo{text-align:center;font-weight:700;color:var(--indigo);margin-bottom:12px}
+.esp p{margin-bottom:12px;color:#3b3146}
+.esp .logo{width:190px;margin:6px auto 0;mix-blend-mode:multiply}
+.insta{display:flex;align-items:center;justify-content:center;gap:10px;max-width:360px;margin:16px auto 0;padding:13px 16px;border-radius:12px;text-decoration:none;color:#fff;font-weight:800;font-family:'Montserrat',sans-serif;font-size:16px;
+  background:linear-gradient(45deg,#f09433,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888);box-shadow:0 8px 20px rgba(204,35,102,.28)}
+.insta svg{width:22px;height:22px;flex:none}
+@media(min-width:700px){.esp{grid-template-columns:260px 1fr}.esp .kicker,.esp h2,.esp .cargo{text-align:left}.esp .logo{margin-left:0}.insta{margin-left:0}}
+
+/* ---------- entrega WhatsApp + app ---------- */
+.entrega{background:linear-gradient(180deg,#eef8f1,var(--creme-2))}
+.zap-badge{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;padding:6px 12px;border-radius:999px;margin:0 auto 10px}
+.zap-badge svg{width:16px;height:16px}
+.celulares{display:grid;gap:18px;justify-items:center;margin:8px 0 26px}
+@media(min-width:700px){.celulares{grid-template-columns:1fr 1fr}}
+.cel{width:100%;max-width:300px;background:#111;border-radius:34px;padding:10px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.tela{border-radius:26px;overflow:hidden;background:#efe7dd;min-height:380px;display:flex;flex-direction:column}
+.zap-top{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px}
+.zap-top .av{width:36px;height:36px;border-radius:50%;background:var(--ouro);color:var(--indigo);display:grid;place-items:center;font-weight:900;font-size:14px;font-family:'Montserrat',sans-serif}
+.zap-top b{font-size:14.5px;display:block}
+.zap-top small{font-size:11.5px;opacity:.85}
+.chat{padding:14px 12px;display:grid;gap:8px;align-content:start;flex:1;background:#e5ddd5}
+.bolha{background:#fff;border-radius:2px 12px 12px 12px;padding:9px 11px 18px;font-size:14px;line-height:1.4;position:relative;max-width:92%;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.bolha .hora{position:absolute;right:8px;bottom:3px;font-size:10.5px;color:#8a8a8a}
+.bolha .lnk{display:block;margin-top:6px;background:#f0f0f0;border-left:4px solid #25d366;border-radius:6px;padding:7px 8px;font-size:13px;color:#075e54;font-weight:700;word-break:break-all}
+.app-top{background:var(--indigo);color:#fff;padding:14px;display:flex;align-items:center;justify-content:space-between}
+.app-top b{font-family:'Montserrat',sans-serif;font-size:15px}
+.app-top span{font-size:11px;background:rgba(255,255,255,.14);padding:4px 8px;border-radius:999px}
+.app-abas{display:flex;gap:6px;padding:10px 12px 4px;background:#fff}
+.app-abas i{font-style:normal;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--creme);color:var(--sub)}
+.app-abas i.on{background:var(--vinho);color:#fff}
+.app-lista{background:#fff;padding:8px 12px 14px;display:grid;gap:8px;flex:1}
+.app-item{display:flex;gap:10px;align-items:center;border:1px solid var(--linha);border-radius:10px;padding:6px}
+.app-item img{width:74px;height:37px;object-fit:cover;border-radius:6px;flex:none}
+.app-item b{font-size:12.5px;line-height:1.25;color:var(--indigo)}
+.app-item small{display:block;font-size:11px;color:var(--verde);font-weight:700}
+.passos-entrega{display:grid;gap:10px;max-width:600px;margin:0 auto;counter-reset:e}
+.pe2{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--linha);border-radius:12px;padding:14px}
+.pe2:before{counter-increment:e;content:counter(e);flex:none;width:30px;height:30px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-weight:800}
+.pe2 b{display:block;color:var(--indigo)}
+.pe2 span{font-size:15px;color:var(--sub)}
+
 footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px;padding:22px 18px;letter-spacing:.03em}
 </style>
 </head>
@@ -288,6 +336,30 @@ footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px
   </div>
 </section>
 
+<!-- ============ ESPECIALISTA ============ -->
+<section>
+  <div class="wrap">
+    <div class="esp">
+      <div class="foto">
+        <img src="images/v2/rosana-neves-520.webp" width="520" height="520" loading="lazy" decoding="async" alt="Rosana Neves, a Dra. Rô">
+        <span class="selo-esp">DRA. RÔ</span>
+      </div>
+      <div>
+        <p class="kicker">Quem está por trás do baralho</p>
+        <h2>Rosana Neves, <span class="dest">a Dra. Rô</span></h2>
+        <p class="cargo">Especialista em arteterapia de orientação junguiana e criadora da Oficina da Dra. Rô</p>
+        <p>Há anos ela se dedica a um mesmo propósito: transformar abordagens terapêuticas profundas em ferramentas concretas, que qualquer pessoa consegue aplicar — no próprio autoconhecimento ou em sessão.</p>
+        <p>O Baralho da Constelação Familiar nasceu desse cuidado: as Ordens do Amor de Hellinger organizadas em cartas, tiragens e falas prontas, pra você constelar com segurança, no seu ritmo.</p>
+        <img class="logo" src="images/v2/logo-oficina-dra-ro.webp" width="440" height="200" loading="lazy" decoding="async" alt="Oficina da Dra. Rô — Arteterapia na Prática">
+        <a class="insta" href="https://www.instagram.com/doutorarooficial/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg>
+          Siga @doutorarooficial
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ DEPOIMENTOS ============ -->
 <section>
   <div class="wrap">
@@ -312,6 +384,42 @@ footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px
       <div>Pagamento único e download imediato;</div>
       <div>Material pronto para impressão;</div>
       <div>Baseado nas Ordens do Amor (Hellinger);</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ENTREGA: WHATSAPP + APP ============ -->
+<section class="entrega">
+  <div class="wrap">
+    <div class="centro"><span class="zap-badge"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg> ACESSO PELO WHATSAPP</span></div>
+    <h2>Você recebe o acesso <span class="dest">no seu WhatsApp</span></h2>
+    <p class="lead">E vê tudo dentro do nosso app — organizado, no celular ou no computador, sem se perder em arquivos.</p>
+
+    <div class="celulares">
+      <div class="cel" aria-hidden="true"><div class="tela">
+        <div class="zap-top"><div class="av">Rô</div><div><b>Oficina da Dra. Rô</b><small>online</small></div></div>
+        <div class="chat">
+          <div class="bolha">Olá! 💜 Seu pagamento foi aprovado.<span class="hora">agora</span></div>
+          <div class="bolha">Seu acesso ao <b>Baralho da Constelação Familiar</b> já está liberado. Toque no link para entrar no app:<span class="lnk">app.oficinadarosana.site</span><span class="hora">agora</span></div>
+          <div class="bolha">Lá dentro estão as 250 cartas, o Manual do Campo, as tiragens e todos os bônus. ✨<span class="hora">agora</span></div>
+        </div>
+      </div></div>
+      <div class="cel" aria-hidden="true"><div class="tela">
+        <div class="app-top"><b>Oficina da Dra. Rô</b><span>Minha biblioteca</span></div>
+        <div class="app-abas"><i class="on">Recursos</i><i>Cursos</i><i>Grupo</i></div>
+        <div class="app-lista">
+          <div class="app-item"><img src="images/v2/app-01-baralho-250-cartas.webp" width="300" height="150" loading="lazy" decoding="async" alt=""><div><b>Baralho — 250 Cartas</b><small>✓ Liberado</small></div></div>
+          <div class="app-item"><img src="images/v2/app-02-manual-do-campo.webp" width="300" height="150" loading="lazy" decoding="async" alt=""><div><b>Manual do Campo</b><small>✓ Liberado</small></div></div>
+          <div class="app-item"><img src="images/v2/app-03-guia-7-tiragens.webp" width="300" height="150" loading="lazy" decoding="async" alt=""><div><b>Guia de 7 Tiragens</b><small>✓ Liberado</small></div></div>
+          <div class="app-item"><img src="images/v2/app-b02-meditacao-reconciliacao-ancestral.webp" width="300" height="150" loading="lazy" decoding="async" alt=""><div><b>Meditação Ancestral (áudio)</b><small>✓ Liberado</small></div></div>
+        </div>
+      </div></div>
+    </div>
+
+    <div class="passos-entrega">
+      <div class="pe2"><div><b>Pagamento aprovado, o link chega no seu WhatsApp</b><span>Em poucos minutos, direto no seu celular.</span></div></div>
+      <div class="pe2"><div><b>Toque no link e entre no nosso app</b><span>Sem senha: você entra com o mesmo e-mail da compra.</span></div></div>
+      <div class="pe2"><div><b>Tudo organizado num só lugar</b><span>Cartas, manual, tiragens e áudios abrem direto no app. Se quiser, adicione à tela de início e use como um aplicativo.</span></div></div>
     </div>
   </div>
 </section>
@@ -352,7 +460,7 @@ footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px
           <span class="preco-grande"><sup>R$</sup>8,19</span>
           <div class="avista">ou <b>R$ 37,00</b> à vista</div>
         </div>
-        <a class="btn pulsa" href="https://lastlink.com/p/C6544CFE5/checkout-payment/">Quero o baralho completo<small>Acesso imediato no seu e-mail</small></a>
+        <a class="btn pulsa" href="https://lastlink.com/p/C6544CFE5/checkout-payment/">Quero o baralho completo<small>Acesso imediato pelo WhatsApp</small></a>
         <p class="seguro">🔒 Compra 100% segura · Garantia de 7 dias</p>
         <p class="limitada"><b>Oferta por Tempo Limitado!</b> Adquira hoje e tenha acesso a todos os materiais em PDF, prontos para download e impressão.</p>
       </div>
@@ -381,8 +489,8 @@ footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px
     <div class="faq">
       <details><summary>Funciona mesmo sozinha, sem terapeuta ou grupo?</summary><p>Sim. O baralho + o Manual do Campo te guiam do embaralhar ao fechamento. Feito pra uso solo, em casa, no seu tempo.</p></details>
       <details><summary>Eu preciso já entender de constelação?</summary><p>Não. O manual explica tudo do zero, na linha das Ordens do Amor. Se você nunca tirou uma carta, consegue.</p></details>
-      <details><summary>É físico ou digital?</summary><p>100% digital, alta resolução: imprime se quiser ter na mão, ou usa direto na tela do celular.</p></details>
-      <details><summary>Quando recebo o acesso?</summary><p>Na hora. Pagamento aprovado, o acesso cai no seu e-mail — download imediato e vitalício.</p></details>
+      <details><summary>É físico ou digital?</summary><p>100% digital, alta resolução: imprime se quiser ter na mão, ou usa direto no nosso app, pelo celular ou computador.</p></details>
+      <details><summary>Quando recebo o acesso?</summary><p>Na hora. Pagamento aprovado, o link de acesso chega no seu WhatsApp e você entra no nosso app, onde está tudo organizado — acesso vitalício.</p></details>
       <details><summary>Isso é tarot ou oráculo de frase pronta?</summary><p>Não. É um baralho sistêmico baseado nas Ordens do Amor de Hellinger. As cartas mapeiam movimentos reais do seu sistema — não dão “mensagem do dia”.</p></details>
       <details><summary>Tenho medo de mexer nisso e piorar. É seguro?</summary><p>Você conduz no seu ritmo, sem reviver nada à força. O foco é enxergar e honrar — o manual mostra como fechar cada tiragem com uma fala de paz.</p></details>
       <details><summary>Serve pra mim se eu for terapeuta/consteladora?</summary><p>Serve. Tem um Protocolo pro Terapeuta mostrando como usar em sessão individual e online.</p></details>
