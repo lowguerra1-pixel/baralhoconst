@@ -168,10 +168,10 @@ h2 .dest{color:var(--vinho)}
 .esp .cargo{text-align:center;font-weight:700;color:var(--indigo);margin-bottom:12px}
 .esp p{margin-bottom:12px;color:#3b3146}
 .esp .logo{width:190px;margin:6px auto 0;mix-blend-mode:multiply}
-.insta{display:flex;align-items:center;justify-content:center;gap:10px;max-width:360px;margin:16px auto 0;padding:13px 16px;border-radius:12px;text-decoration:none;color:#fff;font-weight:800;font-family:'Montserrat',sans-serif;font-size:16px;
-  background:linear-gradient(45deg,#f09433,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888);box-shadow:0 8px 20px rgba(204,35,102,.28)}
-.insta svg{width:22px;height:22px;flex:none}
-@media(min-width:700px){.esp{grid-template-columns:260px 1fr}.esp .kicker,.esp h2,.esp .cargo{text-align:left}.esp .logo{margin-left:0}.insta{margin-left:0}}
+.insta-selo{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;color:var(--sub);font-size:15px}
+.insta-selo b{color:var(--vinho)}
+.insta-selo svg{width:18px;height:18px;flex:none;color:var(--vinho)}
+@media(min-width:700px){.esp{grid-template-columns:260px 1fr}.esp .kicker,.esp h2,.esp .cargo{text-align:left}.esp .logo{margin-left:0}.insta-selo{justify-content:flex-start}}
 
 /* ---------- entrega WhatsApp + app ---------- */
 .entrega{background:linear-gradient(180deg,#eef8f1,var(--creme-2))}
@@ -189,17 +189,12 @@ h2 .dest{color:var(--vinho)}
 .bolha{background:#fff;border-radius:2px 12px 12px 12px;padding:9px 11px 18px;font-size:14px;line-height:1.4;position:relative;max-width:92%;box-shadow:0 1px 1px rgba(0,0,0,.08)}
 .bolha .hora{position:absolute;right:8px;bottom:3px;font-size:10.5px;color:#8a8a8a}
 .bolha .lnk{display:block;margin-top:6px;background:#f0f0f0;border-left:4px solid #25d366;border-radius:6px;padding:7px 8px;font-size:13px;color:#075e54;font-weight:700;word-break:break-all}
-.app-top{background:var(--indigo);color:#fff;padding:14px;display:flex;align-items:center;justify-content:space-between}
-.app-top b{font-family:'Montserrat',sans-serif;font-size:15px}
-.app-top span{font-size:11px;background:rgba(255,255,255,.14);padding:4px 8px;border-radius:999px}
-.app-abas{display:flex;gap:6px;padding:10px 12px 4px;background:#fff}
-.app-abas i{font-style:normal;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--creme);color:var(--sub)}
-.app-abas i.on{background:var(--vinho);color:#fff}
-.app-lista{background:#fff;padding:8px 12px 14px;display:grid;gap:8px;flex:1}
-.app-item{display:flex;gap:10px;align-items:center;border:1px solid var(--linha);border-radius:10px;padding:6px}
-.app-item img{width:74px;height:37px;object-fit:cover;border-radius:6px;flex:none}
-.app-item b{font-size:12.5px;line-height:1.25;color:var(--indigo)}
-.app-item small{display:block;font-size:11px;color:var(--verde);font-weight:700}
+.dentro{width:100%;max-width:340px;align-self:center;background:#fff;border:1px solid var(--linha);border-top:5px solid var(--vinho);border-radius:16px;padding:18px 18px 16px;box-shadow:0 10px 26px rgba(34,25,52,.08)}
+.dentro b{display:block;font-family:'Montserrat',sans-serif;color:var(--indigo);font-size:17px;margin-bottom:10px}
+.dentro ul{list-style:none;display:grid;gap:8px;font-size:15px}
+.dentro li{display:flex;gap:8px}
+.dentro li:before{content:"✓";color:var(--verde);font-weight:900;flex:none}
+.dentro small{display:block;margin-top:12px;color:var(--sub);font-size:13.5px}
 .passos-entrega{display:grid;gap:10px;max-width:600px;margin:0 auto;counter-reset:e}
 .pe2{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--linha);border-radius:12px;padding:14px}
 .pe2:before{counter-increment:e;content:counter(e);flex:none;width:30px;height:30px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-weight:800}
@@ -351,10 +346,10 @@ footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px
         <p>Há anos ela se dedica a um mesmo propósito: transformar abordagens terapêuticas profundas em ferramentas concretas, que qualquer pessoa consegue aplicar — no próprio autoconhecimento ou em sessão.</p>
         <p>O Baralho da Constelação Familiar nasceu desse cuidado: as Ordens do Amor de Hellinger organizadas em cartas, tiragens e falas prontas, pra você constelar com segurança, no seu ritmo.</p>
         <img class="logo" src="images/v2/logo-oficina-dra-ro.webp" width="440" height="200" loading="lazy" decoding="async" alt="Oficina da Dra. Rô — Arteterapia na Prática">
-        <a class="insta" href="https://www.instagram.com/doutorarooficial/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg>
-          Siga @doutorarooficial
-        </a>
+        <p class="insta-selo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+          <span><b>@doutorarooficial</b> no Instagram</span>
+        </p>
       </div>
     </div>
   </div>
@@ -400,25 +395,27 @@ footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px
         <div class="zap-top"><div class="av">Rô</div><div><b>Oficina da Dra. Rô</b><small>online</small></div></div>
         <div class="chat">
           <div class="bolha">Olá! 💜 Seu pagamento foi aprovado.<span class="hora">agora</span></div>
-          <div class="bolha">Seu acesso ao <b>Baralho da Constelação Familiar</b> já está liberado. Toque no link para entrar no app:<span class="lnk">app.oficinadarosana.site</span><span class="hora">agora</span></div>
+          <div class="bolha">Seu acesso ao <b>Baralho da Constelação Familiar</b> já está liberado. Toque no link para entrar no app:<span class="lnk">🔗 Acessar meu Baralho</span><span class="hora">agora</span></div>
           <div class="bolha">Lá dentro estão as 250 cartas, o Manual do Campo, as tiragens e todos os bônus. ✨<span class="hora">agora</span></div>
         </div>
       </div></div>
-      <div class="cel" aria-hidden="true"><div class="tela">
-        <div class="app-top"><b>Oficina da Dra. Rô</b><span>Minha biblioteca</span></div>
-        <div class="app-abas"><i class="on">Recursos</i><i>Cursos</i><i>Grupo</i></div>
-        <div class="app-lista">
-          <div class="app-item"><img src="images/v2/app-01-baralho-250-cartas.webp" width="300" height="150" loading="lazy" decoding="async" alt=""><div><b>Baralho — 250 Cartas</b><small>✓ Liberado</small></div></div>
-          <div class="app-item"><img src="images/v2/app-02-manual-do-campo.webp" width="300" height="150" loading="lazy" decoding="async" alt=""><div><b>Manual do Campo</b><small>✓ Liberado</small></div></div>
-          <div class="app-item"><img src="images/v2/app-03-guia-7-tiragens.webp" width="300" height="150" loading="lazy" decoding="async" alt=""><div><b>Guia de 7 Tiragens</b><small>✓ Liberado</small></div></div>
-          <div class="app-item"><img src="images/v2/app-b02-meditacao-reconciliacao-ancestral.webp" width="300" height="150" loading="lazy" decoding="async" alt=""><div><b>Meditação Ancestral (áudio)</b><small>✓ Liberado</small></div></div>
-        </div>
-      </div></div>
+      <div class="dentro">
+        <b>Dentro do app você encontra:</b>
+        <ul>
+          <li>As 250 cartas do baralho</li>
+          <li>O Manual do Campo</li>
+          <li>O Guia de 7 Tiragens Prontas</li>
+          <li>As Falas Sistêmicas de Cura e o Ritual dos 7 Dias</li>
+          <li>O Protocolo pro Terapeuta</li>
+          <li>Os 5 bônus, incluindo a meditação em áudio</li>
+        </ul>
+        <small>Tudo abre direto no app — celular ou computador.</small>
+      </div>
     </div>
 
     <div class="passos-entrega">
       <div class="pe2"><div><b>Pagamento aprovado, o link chega no seu WhatsApp</b><span>Em poucos minutos, direto no seu celular.</span></div></div>
-      <div class="pe2"><div><b>Toque no link e entre no nosso app</b><span>Sem senha: você entra com o mesmo e-mail da compra.</span></div></div>
+      <div class="pe2"><div><b>Toque no link e entre no nosso app</b><span>Seu acesso fica liberado na hora, no celular ou no computador.</span></div></div>
       <div class="pe2"><div><b>Tudo organizado num só lugar</b><span>Cartas, manual, tiragens e áudios abrem direto no app. Se quiser, adicione à tela de início e use como um aplicativo.</span></div></div>
     </div>
   </div>
