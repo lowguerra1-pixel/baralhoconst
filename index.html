@@ -102,10 +102,23 @@ h2 .dest{color:var(--vinho)}
 .faixa-cta{margin-top:8px}
 
 /* ---------- depoimentos ---------- */
-.carrossel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 18px 14px;margin:0 -18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.deps-sec{background:linear-gradient(180deg,var(--creme-2),var(--creme))}
+.deps-legenda{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:-6px 0 18px}
+.dep-tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;letter-spacing:.02em;padding:5px 11px;border-radius:999px}
+.dep-tag.pessoal{background:#e7f4ec;color:#11683c}
+.dep-tag.pro{background:#f3e4ea;color:var(--vinho-esc)}
+.carrossel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 18px 10px;margin:0 -18px;-webkit-overflow-scrolling:touch;scrollbar-width:none;scroll-padding:0 18px}
 .carrossel::-webkit-scrollbar{display:none}
-.carrossel img{flex:none;width:78%;max-width:320px;scroll-snap-align:center;border-radius:14px}
-.dica-arrastar{text-align:center;font-size:13px;color:var(--sub);margin-top:4px}
+.dep{flex:none;width:80%;max-width:300px;scroll-snap-align:center;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:12px;box-shadow:0 10px 26px rgba(34,25,52,.10)}
+.dep figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:2px 2px 10px}
+.dep figcaption b{font-family:'Montserrat',sans-serif;font-size:16px;color:var(--indigo)}
+.dep img{width:100%;border-radius:12px}
+.deps-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:10px}
+.seta{width:40px;height:40px;border-radius:50%;border:1px solid var(--linha);background:#fff;color:var(--vinho);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(34,25,52,.08)}
+.pontos{display:flex;gap:7px}
+.pontos i{width:8px;height:8px;border-radius:50%;background:#d9cbbb;transition:all .2s}
+.pontos i.on{width:22px;border-radius:999px;background:var(--vinho)}
+@media(min-width:960px){.dep{width:300px}}
 
 /* ---------- garantias rápidas ---------- */
 .checks{display:grid;gap:10px;max-width:560px;margin:0 auto}
@@ -356,23 +369,38 @@ footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px
 </section>
 
 <!-- ============ DEPOIMENTOS ============ -->
-<section>
+<section class="deps-sec">
   <div class="wrap">
-    <h2>Mulheres (e terapeutas) que <span class="dest">finalmente enxergaram o padrão:</span></h2>
-    <p class="lead">Veja como o baralho tem ajudado mulheres e terapeutas a enxergar o padrão que se repetia — e finalmente honrar sem repetir.</p>
-    <div class="carrossel" aria-label="Depoimentos">
-      <img src="images/v2/dep-5-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-6-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-7-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-8-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-9-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-10.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-1-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-2-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-3-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
-      <img src="images/v2/dep-4-1.webp" width="350" height="350" loading="lazy" decoding="async" alt="Depoimento">
+    <h2>Pessoas (e terapeutas) que <span class="dest">finalmente enxergaram o padrão:</span></h2>
+    <p class="lead">Mensagens reais de quem usou o baralho pra se constelar em casa — e de profissionais que já usam em sessão.</p>
+    <div class="deps-legenda"><span class="dep-tag pessoal">🌿 Se constelou em casa</span><span class="dep-tag pro">🩺 Profissional</span></div>
+    <div class="carrossel deps" id="deps" aria-label="Depoimentos">
+      <figure class="dep">
+        <figcaption><span class="dep-tag pessoal">🌿 Constelou a si mesma</span><b>Joice</b></figcaption>
+        <img src="images/v2/dep-joice.webp" width="560" height="931" loading="lazy" decoding="async" alt="Depoimento de Joice no WhatsApp: Criei meus 2 filhos praticamente sozinha… Hoje eles já são adultos e eu continuo querendo resolver todos os problemas deles. Uma das cartas me fez refletir justamente sobre isso.">
+      </figure>
+      <figure class="dep">
+        <figcaption><span class="dep-tag pro">🩺 Terapeuta holístico · constela desde 2017</span><b>Rogério</b></figcaption>
+        <img src="images/v2/dep-rogerio.webp" width="560" height="934" loading="lazy" decoding="async" alt="Depoimento de Rogério no WhatsApp: Gostei principalmente de poder trabalhar questões mais específicas sem necessariamente montar uma constelação inteira. É mais um recurso que posso agregar ao meu trabalho.">
+      </figure>
+      <figure class="dep">
+        <figcaption><span class="dep-tag pessoal">🌿 Constelou a si mesma</span><b>Lúcia Fagundes</b></figcaption>
+        <img src="images/v2/dep-lucia.webp" width="560" height="881" loading="lazy" decoding="async" alt="Depoimento de Lúcia Fagundes no WhatsApp: Minha mãe me contava cada coisa do casamento dela… Quando comecei a mexer nas cartas lembrei muito dessa época.">
+      </figure>
+      <figure class="dep">
+        <figcaption><span class="dep-tag pro">🩺 Consteladora há quase 8 anos</span><b>Fe</b></figcaption>
+        <img src="images/v2/dep-fe.webp" width="560" height="962" loading="lazy" decoding="async" alt="Depoimento de Fe no WhatsApp: Nem esperava tanta coisa pelo valor. Gostei muito da divisão das cartas, principalmente as de excluídos e as falas sistêmicas. Já imprimi e organizei todas aqui no consultório.">
+      </figure>
+      <figure class="dep">
+        <figcaption><span class="dep-tag pessoal">🌿 Constelou a si mesma</span><b>Maria Antonia</b></figcaption>
+        <img src="images/v2/dep-maria-antonia.webp" width="560" height="983" loading="lazy" decoding="async" alt="Depoimento de Maria Antonia no WhatsApp: Quando fiz a tiragem fiquei pensando muito nisso de ter assumido responsabilidades que não eram minhas, porque eu também precisava ser filha.">
+      </figure>
     </div>
-    <p class="dica-arrastar">← arraste para ver mais →</p>
+    <div class="deps-nav">
+      <button type="button" class="seta" data-dir="-1" aria-label="Depoimento anterior">‹</button>
+      <div class="pontos" id="depsPontos"></div>
+      <button type="button" class="seta" data-dir="1" aria-label="Próximo depoimento">›</button>
+    </div>
 
     <div class="checks" style="margin-top:28px">
       <div>Baixe todos os arquivos, salve em uma pasta segura e tenha-os para sempre;</div>
@@ -506,6 +534,21 @@ footer{background:var(--indigo);color:#bfb3cc;text-align:center;font-size:12.5px
 document.querySelectorAll('.ir-oferta').forEach(function (b) {
   b.addEventListener('click', function () { document.getElementById('oferta').scrollIntoView({behavior: 'smooth', block: 'start'}); });
 });
+
+/* depoimentos: setas + pontinhos (rolagem horizontal, não mexe no histórico) */
+(function () {
+  var c = document.getElementById('deps'); if (!c) return;
+  var cards = c.querySelectorAll('.dep'), pts = document.getElementById('depsPontos');
+  cards.forEach(function () { pts.appendChild(document.createElement('i')); });
+  function atual() { var m = c.scrollLeft + c.clientWidth / 2, k = 0, d = 1e9;
+    cards.forEach(function (el, n) { var x = Math.abs(el.offsetLeft + el.offsetWidth / 2 - m); if (x < d) { d = x; k = n; } }); return k; }
+  function marca() { var k = atual(); pts.querySelectorAll('i').forEach(function (p, n) { p.className = n === k ? 'on' : ''; }); }
+  function vai(k) { k = Math.max(0, Math.min(cards.length - 1, k)); var el = cards[k];
+    c.scrollTo({left: el.offsetLeft - (c.clientWidth - el.offsetWidth) / 2, behavior: 'smooth'}); }
+  document.querySelectorAll('.deps-nav .seta').forEach(function (b) { b.addEventListener('click', function () { vai(atual() + Number(b.dataset.dir)); }); });
+  c.addEventListener('scroll', function () { window.requestAnimationFrame(marca); }, {passive: true});
+  marca();
+})();
 
 /* PROMOÇÃO FIM DE ANO: válido até hoje, com contagem até a meia-noite (hora do aparelho). */
 (function () {
